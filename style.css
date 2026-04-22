@@ -133,8 +133,13 @@ footer {
 }
 
 .contenedor img {
+<<<<<<< HEAD
   display: block;
   width: 100%;
+=======
+  width: 80%;
+  display: block;
+>>>>>>> b2e5ab18d2ca08cb54f82320c762cf34c03fda60
 }
 
 .texto {
