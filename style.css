@@ -1,0 +1,161 @@
+body {
+  background-color: rgb(71, 36, 11);
+  font-family: "Mincraft";
+  background-image: url(img5.png);
+}
+@font-face {
+  font-family: "Mincraft";
+  src: url("Minecraftia.ttf");
+}
+.tit1 {
+  font-size: 40px;
+  color: orange;
+}
+#p1 {
+  text-align: center;
+  font-size: 15px;
+  color: white;
+}
+p {
+  text-align: center;
+  font-size: 24px;
+  color: white;
+}
+h2 {
+  text-align: center;
+  color: #5eff00d8;
+}
+h3 {
+  text-align: center;
+  font-size: 24px;
+  color: rgb(255, 255, 255);
+}
+
+.subtitulo {
+  font-size: 25px;
+  color: #f8fc00;
+}
+
+.img-01 {
+  width: 1000px;
+  height: auto;
+}
+.img-02 {
+  text-align: center;
+}
+.img-03 {
+  text-align: center;
+}
+.img-04 {
+  text-align: center;
+}
+ul {
+  font-size: 22px;
+  color: aliceblue;
+}
+h4 {
+  font-size: 28px;
+  color: #8d0303f6;
+}
+h5 {
+  font-size: 22px;
+  color: #00ffffd8;
+}
+
+.olv {
+  text-align: left;
+}
+div {
+  text-align: center;
+}
+.logo {
+  width: 150px;
+}
+header {
+  background-image: url(pasto.jpg);
+  background-size: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section {
+  font-family: "Mincraft";
+  font-size: 24px;
+  color: aliceblue;
+}
+.secciones {
+  display: flex; /* Activa Flexbox */
+  list-style-type: none; /* Elimina los puntos */
+  padding: 0;
+  margin: 0;
+  justify-content: center; /* Centra los elementos horizontalmente (opcional) */
+}
+
+.links {
+  margin: 0 15px; /* Añade espacio entre elementos */
+}
+a {
+  color: purple;
+}
+#servicios {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.infoC {
+  font-size: 26px;
+}
+#Informacion {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.titinf {
+  font-size: 25px;
+}
+footer {
+  background-image: url(piedra.jpg);
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.ig {
+  width: 100px;
+}
+#contacto {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.contenedor {
+  position: relative;
+  width: 100%;
+}
+
+.contenedor img {
+  display: block;
+  width: 100%;
+
+  width: 80%;
+  display: block;
+
+  width: 100%;
+  display: block;
+}
+
+.texto {
+  position: absolute;
+  top: 40%;
+  left: 30%;
+  transform: translate(-22%, -15%);
+
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5); /* fondo oscuro semitransparente */
+  padding: 8px;
+  border-radius: 8px;
+}
+
+#hero {
+  text-align: center;
+}
